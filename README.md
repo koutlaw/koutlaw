@@ -9,7 +9,7 @@ Shop: https://subatomik.co
 CV: [CV.md](https://github.com/koutlaw/koutlaw/blob/main/CV.md)
 
 ## 🤔 I’m currently...
-- Building toward a cybersecurity certification (Security+, hands-on labs, TryHackMe, and more). 
+- Building toward a [cybersecurity certification](https://github.com/koutlaw/cybersecurity-training) (Security+, hands-on labs, TryHackMe, and more). 
 - Owner + Operator of [Subatomik](https://subatomik.co), a cyberpunk bookshop. Preserving physical media in the age of surveillance capitalism.
 - Exploring AI-assisted creative workflows, generative media, and agentic systems.
 - Collecting and sharing rare media, books, and ideas that don’t fit the algorithm.
@@ -24,7 +24,7 @@ CV: [CV.md](https://github.com/koutlaw/koutlaw/blob/main/CV.md)
 - Brands over the years: Mercedes-Benz, Google, Motorola, UNIQLO, Nike, Converse, Ralph Lauren, Unilever/AXE, Microsoft, Citibank, and others.
 
 
-## 📫 How to reach me...
+## 📪 How to reach me...
 - Email: kyle@subatomik.co
 - Portfolio: https://kyleoutlaw.io/
 - Shop: https://subatomik.co
