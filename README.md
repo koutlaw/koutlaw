@@ -6,17 +6,15 @@
 - Speaking and Workshops: SXSW, IXDA, the User Experience Professionals Association, the Internet Freedom Festival, and several other industry events.
 - Education: Masters Degree NYU Tisch School of the Arts. School of Visual Arts (SVA). Syracuse University, BA.
 
+
+CV: [CV.md](https://github.com/koutlaw/koutlaw/blob/main/CV.md)
+
 ## 📪 How to reach me...
 - Email: kyle@subatomik.co
 - Portfolio: https://kyleoutlaw.io/
 - Shop: https://subatomik.co
 - X / Twitter: [@shopsubatomik](https://x.com/shopsubatomik)
 
-Portfolio: https://kyleoutlaw.io/
-
-Shop: https://subatomik.co
-
-CV: [CV.md](https://github.com/koutlaw/koutlaw/blob/main/CV.md)
 
 
 ---
