@@ -1,8 +1,8 @@
-![Kyle Outlaw banner](https://via.placeholder.com/800x200/1a1a2e/00ff88?text=Kyle+Outlaw+%7C+Design+%2B+Tech+%2B+Rare+Media)
 
-# Hello there
 
-Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
+# Kyle Outlaw
+
+I am a Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
 
 Portfolio: https://kyleoutlaw.io/
 
