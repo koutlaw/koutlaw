@@ -1,4 +1,4 @@
-# Hello There 👋, I'm Kyle Outlaw!
+# Hello There 👋
 
 I am a Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
 
