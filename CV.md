@@ -4,6 +4,7 @@
 
 ## High Level
 
++ Building toward a cybersecurity certification (Security+, hands-on labs, TryHackMe, and more).
 + Owner + Operator @ Subatomik, an independent online bookstore and rare media retailer.
 + 30+ years experience in digital design, shops include Publicis Groupe, Razorfish, R/GA. 
 + Brands: Mercedes-Benz, Sprinter, smart car, Google, Motorola, UNIQLO, Unilever, Nike, Converse, Ralph Lauren, Victoria's Secret, Tory Burch, Citi, Microsoft, Morgan Stanley and more. 
