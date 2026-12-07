@@ -9,7 +9,7 @@ Portfolio: https://kyleoutlaw.io/
 Shop: https://subatomik.co
 
 ## 🤔 I’m currently...
-- Building toward a cybersecurity certification (Security+, hands-on labs, TryHackMe, and more). See the [cybersecurity-training](https://github.com/koutlaw/cybersecurity-training) repo.
+- Building toward a cybersecurity certification (Security+, hands-on labs, TryHackMe, and more). 
 - Owner + Operator of [Subatomik](https://subatomik.co), a specialty online bookstore and cultural hub for technology, cryptography, mysticism, and unexplained phenomena. Preserving physical media in the age of surveillance capitalism.
 - Exploring AI-assisted creative workflows, generative media, and agentic systems.
 - Collecting and sharing rare media, books, and ideas that don’t fit the algorithm.
@@ -27,7 +27,7 @@ Shop: https://subatomik.co
 - Portfolio: https://kyleoutlaw.io/
 - Shop: https://subatomik.co
 - X / Twitter: [@shopsubatomik](https://x.com/shopsubatomik)
-- GitHub: [koutlaw](https://github.com/koutlaw)
+
 
 
 ---
