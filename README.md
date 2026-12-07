@@ -1,6 +1,6 @@
-![Kyle Outlaw / DumpsterPhox banner](https://via.placeholder.com/800x200/1a1a2e/00ff88?text=DumpsterPhox+%F0%9F%A6%8A+Design+%2B+Tech+%2B+Rare+Media)
+![Kyle Outlaw banner](https://via.placeholder.com/800x200/1a1a2e/00ff88?text=Kyle+Outlaw+%7C+Design+%2B+Tech+%2B+Rare+Media)
 
-# Hello friend, I'm Kyle Outlaw — also known as DumpsterPhox 🦊
+# Hello friend, I'm Kyle Outlaw!
 
 Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
 
@@ -56,11 +56,8 @@ Shop: https://subatomik.co
 - GitHub: [koutlaw](https://github.com/koutlaw)
 
 ## Fun facts...
-- Prefers to be greeted as DumpsterPhox 🦊
-- Practices Transcendental Meditation and has done performance driving at Laguna Seca.
-- Volunteered with Day One (anti-dating abuse), Unity Prep STEM, Women’s Leadership Network, and climate/regeneration projects.
-- Still a die-hard UNIQLO fan after launching their first US e-commerce site.
-- Thesis work at NYU ITP focused on mobile computing, VR, and media theory.
+- Ran the NYC Marathon 4 times
+- Mountain biking in the Himalayas without a helmet (do not recommend)
 
 ---
 
