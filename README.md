@@ -1,6 +1,4 @@
-
-
-# Kyle Outlaw
+# Hello There 👋, I'm Kyle Outlaw!
 
 I am a Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
 
@@ -22,13 +20,14 @@ Shop: https://subatomik.co
 - Senior Art Director at Modem Media / Poppe Tyson (IBM, Hasbro, Priceline, Kraft, etc.).
 - Brands over the years: Mercedes-Benz, Google, Motorola, UNIQLO, Nike, Converse, Ralph Lauren, Unilever/AXE, Microsoft, Citibank, and others.
 
+## 🎓 Education
+- Masters Degree in Professional Studies, New York University Tisch School of the Arts, Interactive Telecommunications Program (ITP). Thesis and work focused on mobile computing, virtual reality, programming and media theory.
+
 ## 📫 How to reach me...
 - Email: kyle@subatomik.co
 - Portfolio: https://kyleoutlaw.io/
 - Shop: https://subatomik.co
 - X / Twitter: [@shopsubatomik](https://x.com/shopsubatomik)
-
-
 
 ---
 
