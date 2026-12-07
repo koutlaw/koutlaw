@@ -10,7 +10,7 @@ CV: [CV.md](https://github.com/koutlaw/koutlaw/blob/main/CV.md)
 
 ## 🤔 I’m currently...
 - Building toward a cybersecurity certification (Security+, hands-on labs, TryHackMe, and more). 
-- Owner + Operator of [Subatomik](https://subatomik.co), a specialty online bookstore and cultural hub for technology, cryptography, mysticism, and unexplained phenomena. Preserving physical media in the age of surveillance capitalism.
+- Owner + Operator of [Subatomik](https://subatomik.co), a cyberpunk bookshop. Preserving physical media in the age of surveillance capitalism.
 - Exploring AI-assisted creative workflows, generative media, and agentic systems.
 - Collecting and sharing rare media, books, and ideas that don’t fit the algorithm.
 
