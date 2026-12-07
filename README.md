@@ -59,6 +59,7 @@ Shop: https://subatomik.co
 - Ran the NYC Marathon 4 times
 - Mountain biking in the Himalayas without a helmet (do not recommend)
 - Vowed monastic at the Community of the Incarnation
+- Taught English in Japan to surgeons in a hospital, the Japanese Defense Forces, Hitachi and Takeda and more
 
 ---
 
