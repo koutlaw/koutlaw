@@ -1,4 +1,4 @@
-# Hello There 👋
+# Hello there 👋
 
 I am a Designer, technologist, and independent bookseller building Subatomik and exploring the edges of experience design, privacy, and analog media.
 
