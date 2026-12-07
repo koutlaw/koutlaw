@@ -58,6 +58,7 @@ Shop: https://subatomik.co
 ## Fun facts...
 - Ran the NYC Marathon 4 times
 - Mountain biking in the Himalayas without a helmet (do not recommend)
+- Vowed monastic at the Community of the Incarnation
 
 ---
 
