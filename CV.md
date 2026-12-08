@@ -6,7 +6,6 @@
 
 + 30+ years experience in digital design and experience leadership (Publicis Groupe, Razorfish, R/GA).
 + Currently building cybersecurity credentials (MIT xPRO Professional Certificate in Cybersecurity, Security+, hands-on labs).
-+ Owner + Operator of Subatomik, an independent bookstore and rare media retailer structured around privacy-preserving commerce.
 + Brands: Mercedes-Benz, Sprinter, smart car, Google, Motorola, UNIQLO, Unilever, Nike, Converse, Ralph Lauren, Victoria's Secret, Tory Burch, Citi, Microsoft, Morgan Stanley and more.
 + Speaking and Workshops: SXSW, IXDA, the User Experience Professionals Association, the Internet Freedom Festival, and several other industry events.
 + Education: Masters Degree NYU Tisch School of the Arts. School of Visual Arts (SVA). Syracuse University, BA.
@@ -15,12 +14,7 @@
 ## DEPLOYMENTS 
 
 🚀 SUBATOMIK | Owner + Operator | October 2023 to present
-Independent online bookstore and rare media retailer focused on technology, cryptography, and privacy-oriented culture.
-
-- Designed and operate a non-algorithmic commerce experience that prioritizes customer privacy and data minimization.
-- Apply systems thinking to reduce data collection surfaces and resist platform-level tracking common in digital retail.
-- Manage full ownership risk, vendor decisions, and operational security for a small business.
-- Ongoing practical exercise in privacy-by-design, trust, and secure configuration of customer-facing systems.
+Independent online bookstore and rare media retailer. Designed and operate a non-algorithmic commerce experience that prioritizes customer privacy and data minimization. Apply systems thinking to reduce data collection surfaces and resist platform-level tracking common in digital retail. Manage full ownership risk, vendor decisions, and operational security for a small business.
 
 🚀 Publicis Digital Experiences Group | SVP Executive Experience Director | January 2022 to February 2023
 User Experience lead for Mercedes-Benz US and Canada. Scope covered passenger car websites including ecommerce, owners IOS and Android apps, Sprinter Vans, dealership tools/immersive experiences, and Mercedes-Benz financial services.  Initiated immersive user research, concept testing, prototyping, usability testing, and data-driven design initiatives. Received level 4/5 ranking in InVision’s Design Maturity report for experimentation and data-driven design, which was significantly higher than average compared to 234 companies with 10,000+ employees. Pitched and won: Genesis [Hyundai]
