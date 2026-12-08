@@ -6,7 +6,7 @@
 
 + 30+ years experience in digital design and experience leadership (Publicis Groupe, Razorfish, R/GA).
 + Currently building cybersecurity credentials (MIT xPRO Professional Certificate in Cybersecurity, Security+, hands-on labs).
-+ Owner + Operator of Subatomik, an independent bookstore and privacy-focused services practice.
++ Owner + Operator of Subatomik, an independent bookstore.
 + Brands: Mercedes-Benz, Sprinter, smart car, Google, Motorola, UNIQLO, Unilever, Nike, Converse, Ralph Lauren, Victoria's Secret, Tory Burch, Citi, Microsoft, Morgan Stanley and more.
 + Speaking and Workshops: SXSW, IXDA, the User Experience Professionals Association, the Internet Freedom Festival, and several other industry events.
 + Education: Masters Degree NYU Tisch School of the Arts. School of Visual Arts (SVA). Syracuse University, BA.
@@ -15,12 +15,7 @@
 ## DEPLOYMENTS 
 
 🚀 SUBATOMIK | Owner + Operator | October 2023 to present
-Independent bookstore and privacy-focused services practice. Operate a non-algorithmic commerce platform that prioritizes customer privacy and data minimization, and provide practical cybersecurity and data-minimization services to small businesses and creators.
-
-- Design and operate a non-algorithmic commerce experience with reduced data collection surfaces.
-- Deliver practical privacy-by-design, secure configuration, and risk-reduction services for small operators.
-- Manage full ownership risk, vendor decisions, and operational security across both retail and service offerings.
-- Ongoing practice connecting UX/systems thinking with real-world cybersecurity and trust.
+Independent bookstore and privacy-focused services practice. Operate a non-algorithmic commerce platform that prioritizes customer privacy and data minimization, and provide practical cybersecurity and data-minimization services to small businesses and creators. Design and operate a non-algorithmic commerce experience with reduced data collection surfaces. Deliver practical privacy-by-design, secure configuration, and risk-reduction services for small operators. Manage full ownership risk, vendor decisions, and operational security across both retail and service offerings. Ongoing practice connecting UX/systems with real-world cybersecurity and trust.
 
 🚀 Publicis Digital Experiences Group | SVP Executive Experience Director | January 2022 to February 2023
 User Experience lead for Mercedes-Benz US and Canada. Scope covered passenger car websites including ecommerce, owners IOS and Android apps, Sprinter Vans, dealership tools/immersive experiences, and Mercedes-Benz financial services.  Initiated immersive user research, concept testing, prototyping, usability testing, and data-driven design initiatives. Received level 4/5 ranking in InVision’s Design Maturity report for experimentation and data-driven design, which was significantly higher than average compared to 234 companies with 10,000+ employees. Pitched and won: Genesis [Hyundai]
