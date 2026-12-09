@@ -4,8 +4,8 @@
 
 ## High Level
 
-+ 30+ years experience in digital design and experience leadership (Publicis Groupe, Razorfish, R/GA).
 + Currently building cybersecurity credentials.
++ 30+ years experience in digital design and experience leadership (Publicis Groupe, Razorfish, R/GA).
 + Brands: Mercedes-Benz, Sprinter, smart car, Google, Motorola, UNIQLO, Unilever, Nike, Converse, Ralph Lauren, Victoria's Secret, Tory Burch, Citi, Microsoft, Morgan Stanley and more.
 + Speaking and Workshops: SXSW, IXDA, the User Experience Professionals Association, the Internet Freedom Festival, and several other industry events.
 + Education: Masters Degree NYU Tisch School of the Arts. School of Visual Arts (SVA). Syracuse University, BA.
