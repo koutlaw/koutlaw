@@ -1,62 +1,65 @@
 # Kyle Outlaw | CV
 
-
-
 ## High Level
 
-+ Currently building cybersecurity credentials.
-+ 30+ years experience in digital design and experience leadership (Publicis Groupe, Razorfish, R/GA).
-+ Brands: Mercedes-Benz, Sprinter, smart car, Google, Motorola, UNIQLO, Unilever, Nike, Converse, Ralph Lauren, Victoria's Secret, Tory Burch, Citi, Microsoft, Morgan Stanley and more.
-+ Speaking and Workshops: SXSW, IXDA, the User Experience Professionals Association, the Internet Freedom Festival, and several other industry events.
-+ Education: Masters Degree NYU Tisch School of the Arts. School of Visual Arts (SVA). Syracuse University, BA.
+Design and technology practitioner with 30+ years leading digital experience at Publicis Groupe, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently building formal cybersecurity proficiency on a foundation of front-end technology leadership, production web stacks, and Linux/embedded practice. Paused Subatomik (independent privacy-first bookstore and services) to focus on depth over scale.
 
+## Experience
 
-## DEPLOYMENTS 
+### Cybersecurity Focus | Ongoing
+Building proficiency in practical security (Security+, hands-on labs, TryHackMe). Drawing on prior front-end technology team leadership, WordPress production and maintenance, HTML/CSS/JavaScript, CGI/Perl, MySQL, Linux administration, and Raspberry Pi systems work. Emphasis on hardening web properties, threat modeling from a design/systems perspective, and applying UX thinking to security outcomes.
 
-🚀 SUBATOMIK | Owner + Operator | October 2023 to present
-Independent bookstore and services practice. Operate a non-algorithmic commerce platform that prioritizes customer privacy and data minimization, and provide practical cybersecurity services to small businesses and creators. Ongoing practice connecting UX/systems with real-world cybersecurity and trust.
+### Subatomik | Founder | October 2023 – present (on hold)
+Founded and operated an independent bookstore and services practice with a non-algorithmic, privacy-first commerce platform and practical cybersecurity offerings for small businesses and creators. Owned design, front-end build, and systems decisions. Recognized the independent commerce model is difficult to scale; paused active operation to concentrate on formal cybersecurity credentials. Experience directly informs the next chapter: design + technology leadership applied to security.
 
-🚀 Publicis Digital Experiences Group | SVP Executive Experience Director | January 2022 to February 2023
-User Experience lead for Mercedes-Benz US and Canada. Scope covered passenger car websites including ecommerce, owners IOS and Android apps, Sprinter Vans, dealership tools/immersive experiences, and Mercedes-Benz financial services.  Initiated immersive user research, concept testing, prototyping, usability testing, and data-driven design initiatives. 
+### Publicis Digital Experiences Group | SVP Executive Experience Director | January 2022 – February 2023
+User Experience lead for Mercedes-Benz US and Canada. Scope covered passenger car websites (including ecommerce), owners iOS and Android apps, Sprinter Vans, dealership tools and immersive experiences, and Mercedes-Benz financial services. Initiated immersive user research, concept testing, prototyping, usability testing, and data-driven design initiatives.
 
-🚀 Razorfish/Publicis Sapient | VP, Senior Creative Group Director, Experience | May 2011 to Dec 2021
-User experience design practice lead for the Razorfish NY office. Pitched, won and launched new products for Sprinter Vans, Mercedes-Benz In-dealership and auto show immersive experiences, Motorola (a Google company) and UNIQLO. Achieved the number one ranking in J.D. Powers’ Manufacturer’s Website Evaluation Study in both the luxury and mass market categories for the first time in the brand’s history. [Mercedes-Benz][Daimler][Genesis]
+### Razorfish / Publicis Sapient | VP, Senior Creative Group Director, Experience | May 2011 – December 2021
+User experience design practice lead for the Razorfish NY office. Pitched, won, and launched new products for Sprinter Vans, Mercedes-Benz in-dealership and auto-show immersive experiences, Motorola (Google), and UNIQLO. Achieved the number one ranking in J.D. Power’s Manufacturer’s Website Evaluation Study in both luxury and mass-market categories for the first time in the brand’s history.
 
-🚀 R/GA | Interaction Design Director | June 2010 to May 2011
-Clients included Converse and Nike. Lead the UX/UI for the Converse.com redesign, worked on several projects for Nike’s innovation group, and various e-commerce initiatives on Nike.com. Responsible for the creation of concept sketches and designs, detailed wireframes, task flows, user testing plans, and functional specifications. Provided leadership, training, and mentorship to other Interaction Designers and supported various pitch efforts for Nike and Unilever. [Converse][Nike]
+### R/GA | Interaction Design Director | June 2010 – May 2011
+Led UX/UI for the Converse.com redesign; worked on projects for Nike’s innovation group and Nike.com e-commerce. Produced concept sketches, detailed wireframes, task flows, user testing plans, and functional specifications. Mentored interaction designers and supported pitch efforts.
 
-🚀  Razorfish | User Experience Lead | Mar 15 2005 - May 2010
-Mobile subject matter expert, consulted on a variety of projects for Razorfish nationally. Startup mode with Citibank, Microsoft and Morningstar to launch a fintech product which was eventually sold to Capital One. Presented at SXSW three years in a row on topics such as mobile UX and virtual currency, delivered a mobile UX manifesto at Mediabistro’s Think Mobile conference, and was a panelist at OMMA in New York and Los Angeles. Pitched and won a Ralph Lauren assignment which included creating a mobile app and in-store experience and saw it through to launch, resulting in our client being awarded Mobile Marketer of the year. Additional clients: Tory Burch, Victoria’s Secret, Morgan Stanley, EMC, and Prudential. [Ralph Lauren][Morgan Stanley][Microsoft][Citibank]
+### Razorfish | User Experience Lead | March 2005 – May 2010
+Mobile subject matter expert across national projects. Startup mode with Citibank, Microsoft, and Morningstar on a fintech product later sold to Capital One. Pitched and launched a Ralph Lauren mobile app and in-store experience (client named Mobile Marketer of the Year). Additional clients: Tory Burch, Victoria’s Secret, Morgan Stanley, EMC, Prudential. Speaking: SXSW (multiple years), OMMA, Mediabistro Think Mobile.
 
-🚀 Worldnow | VP Design/Creative Director | March 1999 to July 2003
-Startup venture that became the nation's largest network of news and information portals with 250 local media sites, including broadcast TV, newspapers and cable. Led the creative and front-end development teams supporting sites in 120 markets affiliated with ABC, CBS, NBC, FOX, WB and UPN. Started with one designer and built up a 20+ person team with offices in New York and Dallas prior to the dotcom bust. Responsible for creating brand identity, visual design and copywriting, Managed a front-end technology group of five developers with expertise in HTML/CSS, Javascript, PHP, ASP. Clients included New York Times, Time Warner, Dispatch, Meredith, Scripps-Howard and several others. The company was eventually sold to messaging platform Frankly Media for $45 MM. [New York Times][Time Warner]
+### Worldnow | VP Design / Creative Director | March 1999 – July 2003
+Led creative and front-end development for a network that grew to 250 local media sites. Built a 20+ person design and technology organization (New York and Dallas). Managed a five-person front-end technology group working in HTML/CSS, JavaScript, PHP, and ASP. Clients included New York Times, Time Warner, and others. Company later sold to Frankly Media for $45 MM.
 
-🚀  Modem Media/Poppe Tyson | Senior Art Director | January 1996 to March 1999
-Poppe Tyson Interactive — owned by Bozell, Jacobs, Kenyon & Eckhardt — was one of the first digital agencies coming out of the dotcom boom. Responsible for the direction of visual design for large-scale web platforms and digital marketing initiatives. Key clients included IBM, Hasbro, Johnson, Priceline, and Johnson & Johnson, and Kraft. Poppe Tyson was eventually acquired by True North Communications and merged Modem Media, renamed Modem Media Poppe Tyson, and eventually acquired by Digitas.
+### Modem Media / Poppe Tyson | Senior Art Director | January 1996 – March 1999
+Directed visual design for large-scale web platforms and digital marketing. Clients included IBM, Hasbro, Johnson & Johnson, Kraft, Priceline.
 
+## Technology & Systems
 
-## EDU
+- Front-end technology team leadership and production delivery
+- WordPress: theme/plugin work, maintenance, performance
+- HTML/CSS, JavaScript, CGI/Perl, MySQL
+- Linux administration and Raspberry Pi systems
+- Privacy-first platform design and basic hardening practices
+- C++, BASIC (foundational)
 
-### NYU ITP 
+## Education
+
+### NYU ITP
 Masters Degree in Professional Studies, New York University Tisch School of the Arts, Interactive Telecommunications Program (ITP), New York, NY. Thesis and work focused on mobile computing, virtual reality, programming and media theory. | September 2003 to May 2005.
 
 ### SVA
-School of Visual Arts, Computer Art Department, New York, NY. 1 year BFA track. Studies focused on computer art, animation and expressionist painting. 
+School of Visual Arts, Computer Art Department, New York, NY. 1 year BFA track. Studies focused on computer art, animation and expressionist painting.
 
 ### Syracuse University
-B.A., International Relations, Maxwell School of Citizenship, minor in French. Syracuse University, Syracuse NY. 
+B.A., International Relations, Maxwell School of Citizenship, minor in French. Syracuse University, Syracuse NY.
 
+## Training & Certifications
 
-## Training + Certifications
+- Cybersecurity path in progress (Security+, hands-on labs, TryHackMe)
+- A.I. Ready Programme | Level One | Publicis Sapient
+- Accessibility Fundamentals - Disabilities, Guidelines, and Laws | Deque University
+- Web Accessibility Testing: Screen Readers | Deque University
+- AMG Driving Academy | Performance On Track Experience | Laguna Seca Raceway, Monterey CA
+- Transcendental Meditation (TM) | David Lynch Foundation for Consciousness-Based Education and World Peace
 
-+ A.I. Ready Programme | Level One | Publicis Sapient
-+ Accessibility Fundamentals - Disabilities, Guidelines, and Laws | Deque University 
-+ Web Accessibility Testing: Screen Readers | Deque University 
-+ AMG Driving Academy | Performance On Track Experience | Laguna Seca Raceway, Monterey CA
-+ Transcendental Meditation (TM) | David Lynch Foundation for Consciousness-Based Education and World Peace 
-
-
-## Speaking and workshops
+## Speaking and Workshops
 
 Internet Freedom Festival UX Clinic | Valencia, Spain 2018/2019
 
@@ -77,12 +80,11 @@ Think Mobile presented by Mediabistro.com, “Design Matters” | New York 2009 
 
 SXSW Interactive, “Mobile Ubiquitous Computing and the Future of Money” | Austin, Texas 2009 (Panel Organizer and Moderator)
 
-SXSW Interactive, “Life After the iPhone” | Austin, Texas 2008 (Organizer and Panelist) 
-
+SXSW Interactive, “Life After the iPhone” | Austin, Texas 2008 (Organizer and Panelist)
 
 ## Volunteering
 
-Social Media, Center for Spiritual Imagination| 2024-present
+Social Media, Center for Spiritual Imagination | 2024-present
 
 Day One, a nonprofit that partners with youth to end dating abuse and domestic violence. UX/UI consulting, Javascript/CSS/HTML, WordPress. | NYC 2018-2023
 
@@ -90,10 +92,9 @@ Unity Preparatory Charter School, STEM instructor | Brooklyn NY 2020-2022
 
 Women’s Leadership Network Mentor | 2020-2022
 
-Ubiquity University,  Global Regeneration Corps website focused on raising awareness on climate change, UX/UI, animation and accessibility consulting. | 2021
+Ubiquity University, Global Regeneration Corps website focused on raising awareness on climate change, UX/UI, animation and accessibility consulting. | 2021
 
-NYC BigApps, annual competition sponsored by the New York City Economic Development Corporation. Mentor. | New York, NY 2014 
-
+NYC BigApps, annual competition sponsored by the New York City Economic Development Corporation. Mentor. | New York, NY 2014
 
 ## Press
 
@@ -101,20 +102,20 @@ Cultivating a Design Culture | UX Collective https://uxdesign.cc/cultivating-a-d
 
 From The New York Times to Quartz, which publisher is king of the visual web? | Digiday https://digiday.com/sponsored/gumgumbcs-001-782-from-the-washington-post-to-quartz-which-publisher-is-king-of-the-visual-homepage/
 
-Little Love for the Mobile Web in App-Adoring World, Adage http://adage.com/article/digital/love-mobile-web-app-adoring-world/142894/ 
+Little Love for the Mobile Web in App-Adoring World, Adage http://adage.com/article/digital/love-mobile-web-app-adoring-world/142894/
 
-@SXSW:What happens after the iPhone? The Guardian http://www.theguardian.com/media/pda/2008/mar/11/sxswwhathappensaftertheiph 
+@SXSW:What happens after the iPhone? The Guardian http://www.theguardian.com/media/pda/2008/mar/11/sxswwhathappensaftertheiph
 
 Advice on Designing Mobile Sites and Apps, Poynter https://www.poynter.org/reporting-editing/2010/developers-offer-advice-on-designing-mobile-sites-apps/
 
-
-## Select awards
+## Select Awards
 
 D&AD | Wood Pencil
 
-OMMA Award | Online Advertising Creativity 
+OMMA Award | Online Advertising Creativity
 
-Art Director's Club | GoldClio - Gold, Silver, Bronze 
+Art Director's Club | Gold
+Clio - Gold, Silver, Bronze
 
 Cannes Shortlist
 
@@ -122,23 +123,20 @@ Shorty Award
 
 Effie Finalist
 
-WMA Webaward for Outstanding Achievement in Web Development 
+WMA Webaward for Outstanding Achievement in Web Development
 
 Webby Award
 
 IAB Mixx Awards | Gold, Silver
 
-The One Show | Gold, Silver Pencils                                                                           
+The One Show | Gold, Silver Pencils
 
 Google Creative Sandbox
 
 Mobile Marketer of the Year
 
-
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-
 ## Contact
 
-Email :: [kyle@subatomik.co| 
+Email :: kyle@subatomik.co
 Shop :: http://subatomik.co
-Web :: [kyleoutlaw.io](https://kyleoutlaw.io)  | 
+Web :: https://kyleoutlaw.io
