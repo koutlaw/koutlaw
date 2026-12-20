@@ -8,8 +8,8 @@ Design and technology practitioner with 30+ years leading digital experience at 
 ### Cybersecurity Focus | Ongoing
 Building proficiency in practical security (Security+, hands-on labs, TryHackMe). Drawing on prior front-end technology team leadership, WordPress production and maintenance, HTML/CSS/JavaScript, CGI/Perl, MySQL, Linux administration, and Raspberry Pi systems work. Emphasis on hardening web properties, threat modeling from a design/systems perspective, and applying UX thinking to security outcomes.
 
-### Subatomik | Founder | October 2023 – present 
-Founded and operated an independent bookstore and services practice with a non-algorithmic, privacy-first commerce platform and practical cybersecurity offerings for small businesses and creators. Owned design, front-end build, and systems decisions. Recognized the independent commerce model is difficult to scale; paused active operation to concentrate on formal cybersecurity credentials. Experience directly informs the next chapter: design + technology leadership applied to security.
+### Subatomik | Owner + Operator | October 2023 – present 
+Cyberpunk bookstore and services practice with a non-algorithmic, privacy-first commerce platform and practical cybersecurity offerings for small businesses and creators. Owned design, front-end build, and systems decisions. 
 
 ### Publicis Digital Experiences Group | SVP Executive Experience Director | January 2022 – February 2023
 User Experience lead for Mercedes-Benz US and Canada. Scope covered passenger car websites (including ecommerce), owners iOS and Android apps, Sprinter Vans, dealership tools and immersive experiences, and Mercedes-Benz financial services. Initiated immersive user research, concept testing, prototyping, usability testing, and data-driven design initiatives.
@@ -51,7 +51,7 @@ B.A., International Relations, Maxwell School of Citizenship, minor in French. S
 
 ## Training & Certifications
 
-- Cybersecurity path in progress (Security+, hands-on labs, TryHackMe)
+- Cybersecurity training and certification | In Progress (Security+, hands-on labs, TryHackMe)
 - A.I. Ready Programme | Level One | Publicis Sapient
 - Accessibility Fundamentals - Disabilities, Guidelines, and Laws | Deque University
 - Web Accessibility Testing: Screen Readers | Deque University
