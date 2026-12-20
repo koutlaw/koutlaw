@@ -2,8 +2,7 @@
 
 ## High Level
 
-Design and technology practitioner with 30+ years leading digital experience at Publicis Groupe, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently building formal cybersecurity proficiency on a foundation of front-end technology leadership, production web stacks, and Linux/embedded practice. Paused Subatomik (independent privacy-first bookstore and services) to focus on depth over scale.
-
+Design and technology practitioner with 30+ years leading digital experience at Publicis Groupe, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently building formal cybersecurity proficiency on a foundation of front-end technology leadership, production web stacks, and Linux/embedded practice. 
 ## Experience
 
 ### Cybersecurity Focus | Ongoing
