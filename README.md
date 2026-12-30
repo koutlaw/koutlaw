@@ -28,7 +28,6 @@ Full CV details available in the repo.
 - **[Cybersecurity Training](https://github.com/koutlaw/cybersecurity-training)** — Syllabus, checklists, pen-test notes, labs, and resources.
 - **Blog** — Writing on AI, blockchain, quantum, UX, and cybersecurity intersections.
 - Agent Swarm / agent-first creative agency explorations.
-- Generative and conceptual art experiments (historical Midjourney series).
 
 ## Writing
 
