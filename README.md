@@ -34,7 +34,6 @@ Full CV details available in the repo.
 
 Essays and notes on contemplative traditions, UX/cyber convergence, and the agentic economy. Selected pieces live in the [blog](https://github.com/koutlaw/blog) repo and related threads. 
 
-Subscribe or follow for more on the collision of design, security, psychology, and technology.
 
 ## Contact
 
