@@ -1,4 +1,4 @@
-# Kyle Outlaw 🦊
+# Kyle Outlaw 🐱
 
 ## About
 
