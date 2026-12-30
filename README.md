@@ -10,7 +10,7 @@ Design + technology practitioner with 30+ years leading digital experience at Pu
 - Deepening practical security skills and documenting the process.
 - Building agent-first creative and research tools (including Agent Swarm concepts).
 - Writing at the collision of UX, cybersecurity, AI, psychology, and contemplative traditions.
-- Open to advisory, consulting, or collaborative side quests in those spaces — reach out.
+- Advisory, consulting, and collaborative side quests.
 
 ## Work history
 
