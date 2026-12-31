@@ -30,7 +30,7 @@ Full CV details available in the repo.
 
 ## Writing
 
-Essays and notes on contemplative traditions, UX/cyber convergence, and the agentic economy. Selected pieces live in the [blog](https://github.com/koutlaw/blog) repo and related threads. 
+Essays and notes on contemplative traditions, UX/cyber convergence, and the agentic economy. Selected pieces live here [blog](https://kyleoutlaw.io/work).
 
 
 ## Contact
