@@ -2,8 +2,7 @@
 
 ## About
 
-Design + technology practitioner with 30+ years leading digital experience at Publicis, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently operator of Subatomik, a rare-media bookstore and design services practice, also building formal cybersecurity proficiency (Security+, labs, TryHackMe) on a foundation of front-end leadership and production web stacks.
-
+Design + technology practitioner with 30+ years leading digital experience at Publicis, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently operator of Subatomik, a rare-media bookstore and design services practice, also building formal cybersecurity proficiency (Security+, labs, TryHackMe).
 ## Currently
 
 - Operating Subatomik (bookstore + cybersecurity offerings for small businesses and creators).
