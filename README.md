@@ -15,7 +15,7 @@ Design + technology practitioner with 30+ years leading digital experience at Pu
 
 - **Subatomik** — Owner + Operator (Oct 2023–present). Cyberpunk bookstore and privacy-first commerce/services practice. Owned design, front-end, and systems decisions.
 - **Publicis Digital Experiences Group** — SVP Executive Experience Director (Jan 2022–Feb 2023). UX lead for Mercedes-Benz US/Canada (websites, apps, dealership tools, financial services).
-- **Razorfish / Publicis Sapient** — VP, Senior Creative Group Director, Experience (May 2011–Dec 2021). Practice lead; shipped work for Mercedes-Benz, Sprinter, Motorola/Google, UNIQLO, and others. Helped achieve #1 J.D. Power rankings.
+- **Razorfish / Publicis Sapient** — VP, Senior Creative Group Director, Experience (May 2011–Dec 2021). Practice lead; shipped work for Mercedes-Benz, Sprinter, Motorola/Google, UNIQLO, and others. 
 - **R/GA** — Interaction Design Director (2010–2011). Converse.com redesign, Nike innovation and ecommerce.
 - **Earlier** — Razorfish UX Lead (mobile/fintech), Worldnow VP Design/Creative Director (scaled to 250 local media sites), Modem Media Senior Art Director, English Teacher in Japan, Tech Admin at MCI Telecommunications.
 
