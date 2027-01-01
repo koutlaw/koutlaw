@@ -2,7 +2,7 @@
 
 ## High Level
 
-Design and technology practitioner with 30+ years leading digital design at Publicis Groupe, Razorfish, and R/GA. Currently building formal cybersecurity proficiency on a foundation of front-end technology leadership, production web stacks, and Linux/embedded practice. 
+Design and technology practitioner with 30+ years leading digital design at Publicis Groupe, Razorfish, and R/GA. Currently building formal cybersecurity proficiency.
 ## Experience
 
 ### Cybersecurity Focus | Ongoing
