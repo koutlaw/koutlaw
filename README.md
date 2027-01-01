@@ -2,14 +2,14 @@
 
 ## About
 
-Design + technology practitioner with 30+ years leading digital experience at Publicis, Razorfish, and R/GA. Equal parts experience design and hands-on systems work. Currently operator of Subatomik, a rare-media bookstore and design services practice, also building formal cybersecurity proficiency (Security+, labs, TryHackMe).
-## Currently
+Design and technology practitioner with 30+ years leading digital design at Publicis Groupe, Razorfish, and R/GA. Brands include Mercedes-Benz, Motorola, UNIQLO, Nike, Converse, and Ralph Lauren.
 
-- Operating Subatomik (bookstore + cybersecurity offerings for small businesses and creators).
-- Deepening practical security skills and documenting the process.
-- Building agent-first creative and research tools (including Agent Swarm concepts).
-- Writing at the collision of UX, cybersecurity, AI, psychology, and contemplative traditions.
-- Advisory, consulting, and collaborative side quests.
+Experience
+
+Cybersecurity Focus | Ongoing
+
+Building proficiency in practical security (Security+, hands-on labs, TryHackMe). Drawing on prior front-end technology team leadership, WordPress production and maintenance, HTML/CSS/JavaScript, CGI/Perl, MySQL, Linux administration, and Raspberry Pi systems work. Emphasis on hardening web properties, threat modeling from a design/systems perspective, and applying UX thinking to security outcomes.
+
 
 ## Work history
 
