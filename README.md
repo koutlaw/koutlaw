@@ -2,7 +2,7 @@
 
 ## About
 
-Design and technology practitioner with 30+ years leading user experience desogn and research at Publicis Groupe, Razorfish, and R/GA. Brands include Mercedes-Benz, Motorola, UNIQLO, Nike, Converse, and Ralph Lauren.
+Design and technology practitioner with 30+ years leading user experience design, strategy and research at Publicis Groupe, Razorfish, and R/GA. Brands include Mercedes-Benz, Motorola, UNIQLO, Nike, Converse, and Ralph Lauren.
 Building proficiency in practical security (Security+, hands-on labs, TryHackMe). Drawing on prior front-end technology team leadership, WordPress production and maintenance, HTML/CSS/JavaScript, CGI/Perl, MySQL, Linux administration, and Raspberry Pi systems work. Emphasis on hardening web properties, threat modeling from a design/systems perspective, and applying UX thinking to security outcomes.
 
 
