@@ -31,6 +31,4 @@ Essays and notes on contemplative traditions, UX/cyber convergence, and the agen
 ## Contact
 
 - Email: kyle@subatomik.co
-- X: [@shopsubatomik](https://x.com/shopsubatomik)
-- Shop: [subatomik.co](https://subatomik.co)
 - Site: [kyleoutlaw.io](https://kyleoutlaw.io)
