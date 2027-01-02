@@ -8,7 +8,7 @@ Building proficiency in practical security (Security+, hands-on labs, TryHackMe)
 
 ## Work history
 
-- **Subatomik** — Owner + Operator (Oct 2023–present). Cyberpunk bookstore and privacy-first commerce/services practice. Owned design, front-end, and systems decisions.
+- **Subatomik** — Owner + Operator (Oct 2023–present). Cyberpunk bookshop and design practice. 
 - **Publicis Digital Experiences Group** — SVP Executive Experience Director (Jan 2022–Feb 2023). UX lead for Mercedes-Benz US/Canada (websites, apps, dealership tools, financial services).
 - **Razorfish / Publicis Sapient** — VP, Senior Creative Group Director, Experience (May 2011–Dec 2021). Practice lead; shipped work for Mercedes-Benz, Sprinter, Motorola/Google, UNIQLO, and others. 
 - **R/GA** — Interaction Design Director (2010–2011). Converse.com redesign, Nike innovation and ecommerce.
