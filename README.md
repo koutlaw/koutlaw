@@ -18,7 +18,7 @@ Full CV details available in the repo.
 
 ## Focus areas & projects
 
-- **[Subatomik Bookstore](https://subatomik.co)** — cyberpunk bookstore.
+- **[Subatomik](https://subatomik.co)** — cyberpunk bookshop and design practice.
 - **[Cybersecurity Training](https://github.com/koutlaw/cybersecurity-training)** — Syllabus, checklists, pen-test notes, labs, and resources.
 - **[Social Media and Teacher Training @ Center for Spiritual Imagination](https://www.spiritualimagination.org/)** — new monastic community.
 
